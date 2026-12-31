@@ -1,0 +1,6 @@
+# Пакетные файлы Windows читает правильно только с окончаниями строк CRLF
+* text=auto
+*.cmd text eol=crlf
+*.config text eol=crlf
+*.cs text eol=lf
+*.ps1 text eol=lf

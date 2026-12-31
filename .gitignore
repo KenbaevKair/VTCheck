@@ -1,0 +1,9 @@
+# Ключ VirusTotal и данные пользователя
+key.dat
+state.txt
+*.log
+*.log.old
+
+# Результат сборки
+*.exe
+*.pdb
